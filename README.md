@@ -10,6 +10,4 @@ This project demonstrates basic web scraping and text processing without using e
 - Uses a minimalistic approach with Node.js core modules.
 - Beginner-friendly and easy to extend.
 
----
 
-## Project Structure
