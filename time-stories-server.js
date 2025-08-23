@@ -1,10 +1,4 @@
-// time-stories-server.js
-// Requirements from prompt:
-// - Fetch https://time.com and extract the latest 6 stories highlighted on the homepage
-// - Use a basic HTML processing approach (no external/internal packages for parsing)
-// - Expose as a simple GET endpoint: http://<localhost>/getTimeStories
-// - Return an array of { title, link } JSON objects
-// - Single-file, zero dependencies (uses only Node.js built-ins)
+
 
 const http = require('http');
 const https = require('https');
